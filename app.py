@@ -66,6 +66,41 @@ def probability(score: int, intercept: float, slope: float) -> float:
 # ---------------------------------------------------------------
 st.set_page_config(page_title="TBI Prognosis Calculator", page_icon="🧠")
 
+# ---------------------------------------------------------------
+# Metallic + pastel styling (optional; delete this block to remove it)
+# ---------------------------------------------------------------
+st.markdown(
+    """
+    <style>
+    /* Pearl background with a soft silver sheen */
+    .stApp {
+        background: linear-gradient(135deg, #F7F6F9 0%, #ECEBF0 45%, #F6EEF3 100%);
+    }
+    /* Title in a silver-to-lavender metallic gradient */
+    h1 {
+        background: linear-gradient(90deg, #6E6A78, #9C83C4, #C49BB4);
+        -webkit-background-clip: text;
+        -webkit-text-fill-color: transparent;
+    }
+    /* Result cards: brushed-metal look with pastel tints */
+    [data-testid="stMetric"] {
+        background: linear-gradient(145deg, #FFFFFF 0%, #E4E2EA 50%, #F3E8EE 100%);
+        border: 1px solid #D6D3DD;
+        border-radius: 14px;
+        padding: 16px 20px;
+        box-shadow: 0 2px 6px rgba(110, 106, 120, 0.15);
+    }
+    /* Expandable sections in soft mint-silver */
+    [data-testid="stExpander"] {
+        background: linear-gradient(145deg, #F2F7F4, #ECEBF0);
+        border: 1px solid #D6D3DD;
+        border-radius: 12px;
+    }
+    </style>
+    """,
+    unsafe_allow_html=True,
+)
+
 st.title("TBI Prognosis Calculator")
 st.caption("Based on the IMPACT core model (Steyerberg et al., 2008)")
 
